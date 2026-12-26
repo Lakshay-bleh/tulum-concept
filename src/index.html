@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Turn up the roast: unofficial Tulum Coffee concept by Lakshay Jain (not affiliated)</title>
+<meta name="description" content="Unofficial concept by Lakshay Jain, not affiliated with Tulum Coffee. Turn a roast dial, watch one bean go from green to dark, and find which Tulum coffee suits you.">
+<meta name="theme-color" content="#17251c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c5d19c'/%3E%3Cg transform='rotate(-35 16 16)'%3E%3Cellipse cx='16' cy='16' rx='13' ry='9' fill='%235e331b'/%3E%3Cpath d='M4 17q6-5 12-1t12-1' fill='none' stroke='%23c5d19c' stroke-width='2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="./fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script>/* 3D needs a graphics card and a visitor who likes motion; everyone else gets the plain version. ?3d forces it */
+try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!/[?&]still/.test(location.search)){var g=document.createElement('canvas').getContext('webgl2',{failIfMajorPerformanceCaveat:!/[?&]3d/.test(location.search)});if(g){document.documentElement.classList.add('live');(g=g.getExtension('WEBGL_lose_context'))&&g.loseContext()}}}catch(e){}</script>
+</head>
+<body>
+<p class="banner">Unofficial concept by Lakshay Jain. Not affiliated with Tulum Coffee.</p>
+<main>
+<section class="house" data-at="0">
+  <div class="stage"><canvas id="gl" aria-hidden="true"></canvas><img id="pic" alt="" width="900" height="840" hidden></div>
+  <div id="hit"></div>
+  <input id="dial" type="range" min="0" max="4" step="1" value="0" aria-label="Roast">
+  <button id="snd" type="button" aria-pressed="true">Sound on</button>
+  <div class="side">
+    <div id="talk" aria-live="polite"></div>
+    <div class="brew" role="group" aria-labelledby="how"><p id="how">How do you brew?</p><div id="brews"></div></div>
+  </div>
+</section>
+<section class="six">
+  <h2>All six, light to dark</h2>
+  <ul id="six"></ul>
+  <p class="box">Can’t pick? The <a id="box" target="_blank" rel="noopener">sampler box</a> currently has 50 g of each.</p>
+</section>
+</main>
+<footer>
+  <p>Unofficial concept by Lakshay Jain, not affiliated with or endorsed by Tulum Coffee. Nothing is sold here and nothing you do is recorded. Coffee names, roast levels, notes and brewing advice are as listed on tulum.coffee on 27 December 2026; check the shop’s page before you buy. The bean and its colours are my own drawing, not a photo of Tulum’s coffee. The real shop is <a href="https://www.tulum.coffee/">tulum.coffee</a>.</p>
+  <p><a href="https://lakshay-jain.vercel.app">lakshay-jain.vercel.app</a></p>
+</footer>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
