@@ -8,8 +8,7 @@ a{color:inherit;text-underline-offset:.2em}
 button{font:inherit;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation;padding:0}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 [hidden]{display:none!important}
-h1,h2,#six span{font-size:clamp(17px,1.12vw,22px)}
-#six b{font-family:Anybody,sans-serif;text-wrap:balance}
+h1,h2,#six b{font-family:Anybody,sans-serif;text-wrap:balance}
 .banner{height:var(--b);line-height:var(--b);background:var(--ink);color:#fff;text-align:center;font-size:14px;white-space:nowrap;overflow:hidden;position:sticky;top:0;z-index:9}
 .house{--k:0;--tall:0;position:relative;height:calc(100svh - var(--b));min-height:600px;overflow:hidden}
 .stage,#gl{position:absolute;inset:0;width:100%;height:100%}
@@ -42,6 +41,7 @@ h1{font-size:clamp(46px,4.7vw,92px);line-height:.98;letter-spacing:-.01em;font-w
 #six{list-style:none;padding:0}
 #six a{display:grid;grid-template-columns:110px minmax(0,1.5fr) minmax(0,.8fr) minmax(0,1.3fr);gap:0 24px;align-items:center;min-height:104px;border-top:2px solid var(--ink);text-decoration:none}
 #six li:last-child a{border-bottom:2px solid var(--ink)}
+#six span{font-size:clamp(17px,1.12vw,22px)}
 #six img{width:104px;height:auto;display:block}
 #six b{font-size:clamp(23px,2.5vw,42px);line-height:1.02;font-weight:calc(260 + var(--k)*160);font-stretch:calc(84% + var(--k)*4%)}
 #six a:hover b{text-decoration:underline;text-decoration-thickness:3px}

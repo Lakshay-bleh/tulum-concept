@@ -29,7 +29,7 @@ with sync_playwright() as p:
             for q in pts[1:]:g.mouse.move(*q);g.wait_for_timeout(16)
             g.mouse.up()
     g.goto(url+'?dev&3d');g.wait_for_function('!!window.__n',timeout=40000);print('gpu',J('__n.live.info.gpu'))
-    t=until(lambda:not J('__n.live.info.opening'),30);say('opening ends by itself',t);print('opening',t and round(t,1),'s');say('starts green',not now())
+    t=until(lambda:not J('__n.live.info.opening'),30);say('opening ends by itself',t);print('opening',t and round(t,1),'s');say('starts green',not now());say('headings in their own type',J("[...document.querySelectorAll('h1,h2,#six b')].every(e=>getComputedStyle(e).fontFamily.startsWith('Anybody'))"))
     say('all brew buttons in view',inside('#brews button'));say('sound button in view',inside('#snd'))
     B=J('__n.live.box()');side=J("(()=>{const r=document.querySelector('.side').getBoundingClientRect();return[r.left,r.top]})()");say('whole dish in view',B[0]>=0 and B[1]>=0 and (B[3]+26<=side[1]+6 if w<h else B[2]<=side[0]) )
     first=[None,'lumen','thogarihunkal','baarbara','pulneys'];href={'lumen':'lumen','thogarihunkal':'thogarihunkal-medium-roasted-coffee','swell':'the-swell-blend-specialty-blend','baarbara':'baarbara','pulneys':'pulneys-100-organic-coffee','saigon':'the-saigon-blend-specialty-blend'}
